@@ -1,0 +1,1011 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hamna Fatima | BS Nutritionist in Multan</title>
+<meta name="description" content="Hamna Fatima is a BS Nutritionist in Multan offering personalized nutrition guidance, diet planning and healthy lifestyle support.">
+
+<!-- Open Graph -->
+<meta property="og:title" content="Hamna Fatima | BS Nutritionist in Multan">
+<meta property="og:description" content="Personalized nutrition guidance, diet planning and healthy lifestyle support in Multan, Pakistan.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://placehold.co/1200x630/8A9A7E/FBF8F3?text=Hamna+Fatima+%E2%80%94+BS+Nutritionist">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --bg:#FBF8F2;
+  --bg-alt:#F1E9DA;
+  --sage:#8A9A7E;
+  --sage-dark:#5C6E52;
+  --olive:#454C3A;
+  --charcoal:#2A2823;
+  --gold:#B08D53;
+  --white:#FFFFFF;
+  --line:rgba(42,40,35,0.10);
+  --shadow:0 20px 50px -20px rgba(42,40,35,0.18);
+  --shadow-sm:0 8px 24px -12px rgba(42,40,35,0.16);
+  --ease:cubic-bezier(.22,.61,.36,1);
+  --container:1180px;
+}
+
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  font-family:'Inter',sans-serif;
+  color:var(--charcoal);
+  background:var(--bg);
+  line-height:1.6;
+  font-weight:400;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+img{max-width:100%;display:block;}
+a{color:inherit;text-decoration:none;}
+ul{list-style:none;}
+button{font-family:inherit;cursor:pointer;border:none;background:none;}
+h1,h2,h3,h4{font-family:'Fraunces',serif;font-weight:500;color:var(--olive);letter-spacing:-0.01em;}
+
+.wrap{max-width:var(--container);margin:0 auto;padding:0 32px;}
+.eyebrow{
+  font-size:12.5px;
+  letter-spacing:0.18em;
+  text-transform:uppercase;
+  color:var(--sage-dark);
+  font-weight:600;
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+}
+.eyebrow::before{
+  content:"";
+  width:22px;height:1px;background:var(--gold);
+}
+.section{padding:120px 0;position:relative;}
+.section-head{max-width:640px;margin-bottom:64px;}
+.section-head h2{font-size:clamp(30px,4vw,44px);margin-top:14px;line-height:1.15;}
+.section-head p{margin-top:18px;font-size:16.5px;color:#5A574F;max-width:520px;}
+.section-head.center{margin-left:auto;margin-right:auto;text-align:center;}
+.section-head.center .eyebrow{justify-content:center;}
+.section-head.center .eyebrow::before{display:none;}
+.section-head.center p{margin-left:auto;margin-right:auto;}
+
+.btn{
+  display:inline-flex;align-items:center;gap:10px;
+  padding:15px 30px;
+  border-radius:100px;
+  font-size:14.5px;font-weight:600;letter-spacing:0.01em;
+  transition:all .4s var(--ease);
+  white-space:nowrap;
+}
+.btn-primary{background:var(--olive);color:var(--white);box-shadow:var(--shadow-sm);}
+.btn-primary:hover{background:var(--sage-dark);transform:translateY(-2px);box-shadow:var(--shadow);}
+.btn-outline{border:1.5px solid var(--olive);color:var(--olive);}
+.btn-outline:hover{background:var(--olive);color:var(--white);transform:translateY(-2px);}
+.btn-light{background:var(--white);color:var(--olive);}
+.btn-light:hover{background:var(--gold);color:var(--white);transform:translateY(-2px);}
+.btn svg{width:16px;height:16px;flex-shrink:0;transition:transform .35s var(--ease);}
+.btn:hover svg{transform:translateX(3px);}
+
+/* Sprig / signature motif */
+.sprig{stroke:var(--sage-dark);stroke-width:1.4;fill:none;stroke-linecap:round;stroke-linejoin:round;}
+.sprig-draw path,.sprig-draw circle,.sprig-draw ellipse{
+  stroke-dasharray:400;stroke-dashoffset:400;
+  transition:stroke-dashoffset 1.6s var(--ease);
+}
+.sprig-draw.in-view path,.sprig-draw.in-view circle,.sprig-draw.in-view ellipse{stroke-dashoffset:0;}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .8s var(--ease),transform .8s var(--ease);}
+.reveal.in-view{opacity:1;transform:translateY(0);}
+.reveal-stagger > *{opacity:0;transform:translateY(22px);transition:opacity .7s var(--ease),transform .7s var(--ease);}
+.reveal-stagger.in-view > *{opacity:1;transform:translateY(0);}
+.reveal-stagger.in-view > *:nth-child(1){transition-delay:.05s;}
+.reveal-stagger.in-view > *:nth-child(2){transition-delay:.14s;}
+.reveal-stagger.in-view > *:nth-child(3){transition-delay:.23s;}
+.reveal-stagger.in-view > *:nth-child(4){transition-delay:.32s;}
+.reveal-stagger.in-view > *:nth-child(5){transition-delay:.41s;}
+.reveal-stagger.in-view > *:nth-child(6){transition-delay:.5s;}
+
+@media (prefers-reduced-motion: reduce){
+  *{animation:none !important;transition:none !important;}
+  .reveal,.reveal-stagger>*{opacity:1;transform:none;}
+  .sprig-draw path,.sprig-draw circle,.sprig-draw ellipse{stroke-dashoffset:0;}
+}
+
+:focus-visible{outline:2px solid var(--sage-dark);outline-offset:3px;border-radius:4px;}
+
+/* ---------- NAV ---------- */
+header{
+  position:fixed;top:0;left:0;right:0;z-index:200;
+  padding:22px 0;
+  transition:all .4s var(--ease);
+  background:transparent;
+}
+header.scrolled{
+  padding:14px 0;
+  background:rgba(251,248,242,0.88);
+  backdrop-filter:blur(14px);
+  box-shadow:0 1px 0 var(--line);
+}
+nav{display:flex;align-items:center;justify-content:space-between;}
+.logo{font-family:'Fraunces',serif;font-size:21px;font-weight:600;color:var(--olive);display:flex;align-items:center;gap:9px;}
+.logo .dot{width:6px;height:6px;border-radius:50%;background:var(--gold);}
+.nav-links{display:flex;align-items:center;gap:38px;}
+.nav-links a{
+  font-size:14px;font-weight:500;color:var(--charcoal);position:relative;padding:4px 0;
+}
+.nav-links a::after{
+  content:"";position:absolute;left:0;bottom:0;width:0;height:1px;background:var(--sage-dark);
+  transition:width .35s var(--ease);
+}
+.nav-links a:hover::after{width:100%;}
+.nav-cta{display:flex;align-items:center;gap:22px;}
+.nav-cta .btn-primary{padding:12px 24px;font-size:13.5px;}
+.burger{display:none;flex-direction:column;gap:5px;width:26px;z-index:220;}
+.burger span{height:2px;background:var(--olive);border-radius:2px;transition:all .35s var(--ease);}
+.burger.open span:nth-child(1){transform:translateY(7px) rotate(45deg);}
+.burger.open span:nth-child(2){opacity:0;}
+.burger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+
+.mobile-menu{
+  position:fixed;inset:0;background:var(--bg);z-index:190;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:30px;
+  transform:translateY(-100%);transition:transform .5s var(--ease);
+}
+.mobile-menu.open{transform:translateY(0);}
+.mobile-menu a{font-family:'Fraunces',serif;font-size:26px;color:var(--olive);}
+
+/* ---------- HERO ---------- */
+.hero{
+  padding:190px 0 110px;
+  position:relative;
+  background:
+    radial-gradient(700px 500px at 88% 10%, rgba(138,154,126,0.16), transparent 60%),
+    radial-gradient(600px 400px at 8% 90%, rgba(176,141,83,0.10), transparent 60%);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr 0.95fr;gap:60px;align-items:center;}
+.hero-copy .location{
+  display:flex;align-items:center;gap:8px;font-size:13.5px;color:var(--sage-dark);font-weight:600;margin-bottom:22px;
+  text-transform:uppercase;letter-spacing:0.1em;
+}
+.hero-copy h1{
+  font-size:clamp(38px,5.6vw,64px);
+  line-height:1.08;
+  margin-bottom:24px;
+  color:var(--olive);
+}
+.hero-copy h1 em{color:var(--sage-dark);font-style:italic;font-weight:400;}
+.hero-copy .sub{font-size:17.5px;color:#5A574F;max-width:480px;margin-bottom:34px;}
+.hero-name-card{
+  display:flex;align-items:center;gap:16px;margin-bottom:38px;
+}
+.hero-name-card .avatar-mini{
+  width:52px;height:52px;border-radius:50%;
+  background:linear-gradient(155deg,var(--sage) 0%, var(--sage-dark) 100%);
+  display:flex;align-items:center;justify-content:center;color:var(--white);
+  font-family:'Fraunces',serif;font-size:17px;flex-shrink:0;
+}
+.hero-name-card .who .name{font-family:'Fraunces',serif;font-size:19px;color:var(--olive);}
+.hero-name-card .who .role{font-size:13px;color:#736F64;letter-spacing:.02em;}
+.hero-actions{display:flex;gap:16px;flex-wrap:wrap;}
+
+.hero-visual{position:relative;display:flex;align-items:center;justify-content:center;}
+.blob-shape{
+  width:100%;aspect-ratio:1/1.05;max-width:460px;
+  background:linear-gradient(160deg,#EFE7D6 0%, #DDE3D2 55%, #C7D2BE 100%);
+  border-radius:44% 56% 60% 40% / 50% 45% 55% 50%;
+  position:relative;overflow:hidden;
+  box-shadow:var(--shadow);
+  display:flex;align-items:center;justify-content:center;
+  animation:morph 14s ease-in-out infinite;
+}
+@keyframes morph{
+  0%,100%{border-radius:44% 56% 60% 40% / 50% 45% 55% 50%;}
+  50%{border-radius:58% 42% 46% 54% / 42% 55% 45% 58%;}
+}
+.blob-shape .placeholder-mark{
+  text-align:center;color:var(--olive);opacity:.72;
+}
+.blob-shape .placeholder-mark svg{width:56px;height:56px;margin:0 auto 10px;stroke:var(--olive);}
+.blob-shape .placeholder-mark span{font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;font-weight:600;display:block;}
+.blob-shape .placeholder-mark small{font-size:11px;color:#736F64;display:block;margin-top:4px;}
+.float-badge{
+  position:absolute;background:var(--white);border-radius:18px;padding:14px 18px;
+  box-shadow:var(--shadow-sm);display:flex;align-items:center;gap:12px;
+  animation:float 6s ease-in-out infinite;
+}
+.float-badge svg{width:24px;height:24px;stroke:var(--sage-dark);flex-shrink:0;}
+.float-badge .fb-title{font-size:13px;font-weight:600;color:var(--olive);}
+.float-badge .fb-sub{font-size:11.5px;color:#807C71;}
+.fb1{top:8%;left:-6%;animation-delay:0s;}
+.fb2{bottom:10%;right:-8%;animation-delay:2s;}
+@keyframes float{0%,100%{transform:translateY(0);}50%{transform:translateY(-14px);}}
+
+.hero-decoline{position:absolute;top:120px;right:4%;width:120px;height:220px;opacity:.5;z-index:-1;}
+
+@media(max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-visual{order:-1;max-width:340px;margin:0 auto 20px;}
+  .float-badge{display:none;}
+}
+
+/* ---------- SCALLOP DIVIDER ---------- */
+.divider{height:46px;width:100%;overflow:hidden;line-height:0;}
+.divider svg{width:100%;height:100%;}
+
+/* ---------- ABOUT ---------- */
+.about{background:var(--bg-alt);}
+.about-grid{display:grid;grid-template-columns:0.85fr 1.15fr;gap:70px;align-items:center;}
+.about-photo{position:relative;}
+.about-photo .frame{
+  border-radius:28px;aspect-ratio:4/5;
+  background:linear-gradient(165deg,#E4DCC9 0%,#C9D3BC 100%);
+  display:flex;align-items:center;justify-content:center;
+  box-shadow:var(--shadow);position:relative;overflow:hidden;
+}
+.about-photo .frame .placeholder-mark{text-align:center;color:var(--olive);opacity:.7;}
+.about-photo .frame .placeholder-mark svg{width:60px;height:60px;margin:0 auto 12px;stroke:var(--olive);}
+.about-photo .frame .placeholder-mark span{font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;font-weight:600;}
+.about-photo .frame .placeholder-mark small{display:block;font-size:11px;color:#736F64;margin-top:5px;}
+.about-photo::after{
+  content:"";position:absolute;bottom:-22px;left:-22px;width:100px;height:100px;
+  border:1.5px solid var(--gold);border-radius:50%;opacity:.5;z-index:-1;
+}
+.about-copy .eyebrow{margin-bottom:6px;}
+.about-copy h2{font-size:clamp(30px,3.6vw,42px);margin-bottom:22px;}
+.about-copy p{color:#524F46;font-size:16px;margin-bottom:18px;max-width:540px;}
+.about-tags{display:flex;gap:14px;flex-wrap:wrap;margin:28px 0 32px;}
+.about-tags span{
+  background:var(--white);padding:10px 18px;border-radius:100px;font-size:13.5px;font-weight:600;color:var(--olive);
+  box-shadow:var(--shadow-sm);
+}
+
+/* ---------- STATS / EXPERIENCE ---------- */
+.stats{background:var(--olive);color:var(--bg);}
+.stats .section-head h2,.stats .section-head p{color:var(--bg);}
+.stats .section-head p{color:#D8D9CB;}
+.stats .eyebrow{color:var(--gold);}
+.stats .eyebrow::before{background:var(--gold);}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(255,255,255,0.14);border-radius:24px;overflow:hidden;}
+.stat-card{background:var(--olive);padding:44px 30px;text-align:center;}
+.stat-card .num{font-family:'Fraunces',serif;font-size:clamp(30px,3vw,40px);color:var(--bg);margin-bottom:8px;}
+.stat-card .label{font-size:13.5px;color:#C9CBBB;letter-spacing:.02em;}
+@media(max-width:768px){.stats-grid{grid-template-columns:1fr 1fr;}}
+
+/* ---------- SERVICES ---------- */
+.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;}
+.service-card{
+  background:var(--white);border-radius:24px;padding:38px 32px;
+  box-shadow:var(--shadow-sm);border:1px solid transparent;
+  transition:all .45s var(--ease);
+}
+.service-card:hover{transform:translateY(-8px);border-color:var(--sage);box-shadow:var(--shadow);}
+.service-card .icon-wrap{
+  width:56px;height:56px;border-radius:16px;background:var(--bg-alt);
+  display:flex;align-items:center;justify-content:center;margin-bottom:22px;
+  transition:background .4s var(--ease);
+}
+.service-card:hover .icon-wrap{background:var(--sage);}
+.service-card .icon-wrap svg{width:26px;height:26px;stroke:var(--sage-dark);transition:stroke .4s var(--ease);}
+.service-card:hover .icon-wrap svg{stroke:var(--white);}
+.service-card h3{font-size:19px;margin-bottom:12px;}
+.service-card p{font-size:14.5px;color:#635F55;}
+@media(max-width:900px){.services-grid{grid-template-columns:1fr 1fr;}}
+@media(max-width:600px){.services-grid{grid-template-columns:1fr;}}
+
+/* ---------- PROGRAMS ---------- */
+.programs{background:var(--bg-alt);}
+.programs-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;}
+.program-card{
+  background:var(--white);border-radius:26px;padding:0;overflow:hidden;
+  box-shadow:var(--shadow-sm);transition:all .45s var(--ease);position:relative;
+}
+.program-card:hover{transform:translateY(-8px);box-shadow:var(--shadow);}
+.program-card.featured{background:var(--olive);color:var(--bg);}
+.program-top{padding:38px 32px 0;}
+.program-card .tag{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--sage-dark);font-weight:700;}
+.program-card.featured .tag{color:var(--gold);}
+.program-card h3{font-size:22px;margin:14px 0 14px;}
+.program-card.featured h3{color:var(--bg);}
+.program-card p{font-size:14.5px;color:#635F55;margin-bottom:26px;}
+.program-card.featured p{color:#D8D9CB;}
+.program-bottom{padding:0 32px 34px;}
+.program-card .btn{width:100%;justify-content:center;}
+@media(max-width:900px){.programs-grid{grid-template-columns:1fr;max-width:440px;margin:0 auto;}}
+
+/* ---------- WHY CHOOSE ---------- */
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:30px 40px;}
+.why-item{display:flex;gap:18px;align-items:flex-start;}
+.why-item .num-sprig{flex-shrink:0;width:44px;height:44px;}
+.why-item h4{font-size:17px;margin-bottom:6px;}
+.why-item p{font-size:14px;color:#635F55;}
+@media(max-width:900px){.why-grid{grid-template-columns:1fr 1fr;}}
+@media(max-width:600px){.why-grid{grid-template-columns:1fr;}}
+
+/* ---------- HOW IT WORKS ---------- */
+.how{background:var(--bg-alt);}
+.how-track{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:36px;}
+.how-track::before{
+  content:"";position:absolute;top:26px;left:6%;right:6%;height:1px;
+  background:repeating-linear-gradient(to right, var(--sage) 0 8px, transparent 8px 16px);
+  z-index:0;
+}
+.how-step{position:relative;z-index:1;}
+.how-step .step-mark{
+  width:52px;height:52px;border-radius:50%;background:var(--bg-alt);border:1.5px solid var(--sage);
+  display:flex;align-items:center;justify-content:center;font-family:'Fraunces',serif;color:var(--olive);
+  font-size:17px;margin-bottom:22px;
+}
+.how .how-step .step-mark{background:var(--bg);}
+.how-step h4{font-size:16.5px;margin-bottom:8px;}
+.how-step p{font-size:13.8px;color:#635F55;}
+@media(max-width:900px){.how-track{grid-template-columns:1fr 1fr;row-gap:44px;}.how-track::before{display:none;}}
+@media(max-width:600px){.how-track{grid-template-columns:1fr;}}
+
+/* ---------- TESTIMONIALS ---------- */
+.testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;}
+.testi-card{
+  background:var(--bg-alt);border-radius:24px;padding:34px 30px;position:relative;
+  border:1px dashed var(--sage);
+}
+.testi-card .quote-mark{font-family:'Fraunces',serif;font-size:52px;color:var(--sage);line-height:0;display:block;margin-bottom:10px;}
+.testi-card p{font-style:italic;color:#4E4B43;font-size:15.5px;margin-bottom:22px;}
+.testi-card .who{display:flex;align-items:center;gap:12px;}
+.testi-card .who .av{width:38px;height:38px;border-radius:50%;background:var(--sage);opacity:.5;}
+.testi-card .who .n{font-size:13.5px;font-weight:600;color:var(--olive);}
+.testi-card .who .r{font-size:11.5px;color:#807C71;}
+.testi-note{text-align:center;margin-top:36px;font-size:13px;color:#807C71;}
+@media(max-width:900px){.testi-grid{grid-template-columns:1fr;}}
+
+/* ---------- FAQ ---------- */
+.faq{background:var(--bg-alt);}
+.faq-list{max-width:760px;margin:0 auto;}
+.faq-item{border-bottom:1px solid var(--line);}
+.faq-q{
+  display:flex;align-items:center;justify-content:space-between;
+  padding:26px 4px;font-family:'Fraunces',serif;font-size:18px;color:var(--olive);
+  width:100%;text-align:left;gap:20px;
+}
+.faq-q .plus{width:26px;height:26px;border-radius:50%;border:1.5px solid var(--sage);flex-shrink:0;position:relative;transition:transform .4s var(--ease), background .4s var(--ease);}
+.faq-q .plus::before,.faq-q .plus::after{content:"";position:absolute;background:var(--sage-dark);transition:all .3s var(--ease);}
+.faq-q .plus::before{top:50%;left:6px;right:6px;height:1.4px;transform:translateY(-50%);}
+.faq-q .plus::after{left:50%;top:6px;bottom:6px;width:1.4px;transform:translateX(-50%);}
+.faq-item.open .plus{background:var(--sage-dark);}
+.faq-item.open .plus::after{opacity:0;}
+.faq-item.open .plus::before{background:var(--white);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .5s var(--ease);}
+.faq-a p{padding:0 4px 26px;font-size:14.8px;color:#5A574F;max-width:640px;}
+
+/* ---------- INSTAGRAM ---------- */
+.insta{text-align:center;}
+.insta-inner{max-width:560px;margin:0 auto;}
+.insta-handle{
+  display:inline-flex;align-items:center;gap:10px;margin:20px 0 30px;
+  font-family:'Fraunces',serif;font-size:22px;color:var(--olive);
+}
+.insta-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;max-width:640px;margin:0 auto 38px;}
+.insta-tile{
+  aspect-ratio:1/1;border-radius:16px;
+  background:linear-gradient(150deg,#E4DCC9,#C7D2BE);
+  display:flex;align-items:center;justify-content:center;
+  transition:transform .4s var(--ease);
+}
+.insta-tile:hover{transform:scale(1.05);}
+.insta-tile svg{width:22px;height:22px;stroke:var(--olive);opacity:.6;}
+@media(max-width:600px){.insta-grid{grid-template-columns:repeat(4,1fr);gap:8px;}}
+
+/* ---------- CTA BAND ---------- */
+.cta-band{
+  background:linear-gradient(135deg,var(--sage-dark) 0%, var(--olive) 100%);
+  color:var(--bg);border-radius:36px;
+  padding:80px 60px;text-align:center;position:relative;overflow:hidden;
+  margin:0 32px;
+}
+.cta-band::before{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(500px 300px at 15% 0%, rgba(255,255,255,0.10), transparent 60%);
+}
+.cta-band h2{color:var(--bg);font-size:clamp(28px,4vw,42px);margin-bottom:16px;position:relative;}
+.cta-band p{color:#DCE0D0;max-width:480px;margin:0 auto 34px;position:relative;}
+.cta-band .btn{position:relative;}
+
+/* ---------- CONTACT ---------- */
+.contact-grid{display:grid;grid-template-columns:0.85fr 1.15fr;gap:60px;}
+.contact-info h2{font-size:clamp(28px,3.4vw,38px);margin-bottom:8px;}
+.contact-info .role{color:var(--sage-dark);font-weight:600;font-size:14px;margin-bottom:30px;}
+.contact-row{display:flex;gap:16px;align-items:flex-start;margin-bottom:26px;}
+.contact-row .ic{
+  width:42px;height:42px;border-radius:12px;background:var(--bg-alt);flex-shrink:0;
+  display:flex;align-items:center;justify-content:center;
+}
+.contact-row .ic svg{width:19px;height:19px;stroke:var(--sage-dark);}
+.contact-row .t{font-size:12.5px;text-transform:uppercase;letter-spacing:.06em;color:#807C71;font-weight:600;}
+.contact-row .v{font-size:15px;color:var(--olive);font-weight:500;}
+.contact-form{
+  background:var(--white);border-radius:26px;padding:44px;box-shadow:var(--shadow-sm);
+}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-bottom:18px;}
+.field{display:flex;flex-direction:column;gap:8px;}
+.field.full{grid-column:1/-1;}
+.field label{font-size:12.5px;font-weight:600;letter-spacing:.03em;color:var(--olive);}
+.field input,.field textarea{
+  border:1.5px solid var(--line);background:var(--bg);border-radius:12px;padding:13px 16px;
+  font-family:inherit;font-size:14.5px;color:var(--charcoal);transition:border-color .3s var(--ease);
+}
+.field input:focus,.field textarea:focus{border-color:var(--sage-dark);outline:none;}
+.field textarea{resize:vertical;min-height:100px;}
+.form-note{font-size:12px;color:#807C71;margin-top:14px;}
+.form-success{display:none;text-align:center;padding:30px 0;}
+.form-success.show{display:block;}
+.form-success svg{width:44px;height:44px;stroke:var(--sage-dark);margin:0 auto 14px;}
+@media(max-width:900px){.contact-grid{grid-template-columns:1fr;}.form-row{grid-template-columns:1fr;}}
+
+/* ---------- FOOTER ---------- */
+footer{background:var(--olive);color:#CBCDBD;padding:60px 0 30px;}
+.footer-top{display:flex;justify-content:space-between;align-items:flex-start;gap:40px;flex-wrap:wrap;padding-bottom:40px;border-bottom:1px solid rgba(255,255,255,0.12);}
+.footer-brand .logo{color:var(--bg);}
+.footer-brand p{margin-top:10px;font-size:13.5px;color:#AEB19E;max-width:260px;}
+.footer-links{display:flex;gap:34px;flex-wrap:wrap;}
+.footer-links a{font-size:13.8px;color:#CBCDBD;transition:color .3s var(--ease);}
+.footer-links a:hover{color:var(--gold);}
+.footer-social a{
+  width:40px;height:40px;border-radius:50%;border:1.5px solid rgba(255,255,255,0.25);
+  display:flex;align-items:center;justify-content:center;transition:all .3s var(--ease);
+}
+.footer-social a:hover{background:var(--gold);border-color:var(--gold);}
+.footer-social svg{width:18px;height:18px;stroke:var(--bg);}
+.footer-bottom{display:flex;justify-content:space-between;align-items:center;padding-top:26px;font-size:12.5px;color:#9A9D8B;flex-wrap:wrap;gap:10px;}
+
+/* generic responsive */
+@media(max-width:1024px){
+  .nav-links,.nav-cta .btn-primary{display:none;}
+  .burger{display:flex;}
+  .about-grid,.contact-grid{grid-template-columns:1fr;}
+  .about-photo{max-width:320px;margin:0 auto;}
+  .stats-grid{border-radius:20px;}
+  .cta-band{margin:0 16px;padding:60px 28px;}
+}
+@media(max-width:768px){
+  .section{padding:80px 0;}
+  .services-grid,.programs-grid,.why-grid{gap:20px;}
+}
+</style>
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header id="siteHeader">
+  <div class="wrap">
+    <nav>
+      <a href="#home" class="logo"><span class="dot"></span>Hamna Fatima</a>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#programs">Programs</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-cta">
+        <a href="#contact" class="btn btn-primary">Book a Consultation</a>
+        <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#services">Services</a>
+  <a href="#programs">Programs</a>
+  <a href="#experience">Experience</a>
+  <a href="#faq">FAQ</a>
+  <a href="#contact">Contact</a>
+  <a href="#contact" class="btn btn-primary" style="margin-top:10px;">Book a Consultation</a>
+</div>
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="home">
+  <svg class="hero-decoline sprig sprig-draw" viewBox="0 0 120 220" aria-hidden="true">
+    <path d="M60 10 C 40 60, 80 100, 55 150 C 40 180, 65 200, 60 215"/>
+    <path d="M60 40 C 75 45, 85 35, 90 20"/>
+    <path d="M56 80 C 40 85, 28 78, 22 65"/>
+    <path d="M58 130 C 75 135, 88 125, 92 112"/>
+  </svg>
+  <div class="wrap hero-grid">
+    <div class="hero-copy reveal in-view">
+      <div class="location">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-11a7 7 0 0114 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+        Multan, Pakistan
+      </div>
+      <h1>Nourish Your Body.<br><em>Transform</em> Your Life.</h1>
+      <p class="sub">Personalized nutrition guidance designed to help you build healthier habits, achieve your wellness goals and create a lifestyle that lasts.</p>
+
+      <div class="hero-name-card">
+        <div class="avatar-mini">HF</div>
+        <div class="who">
+          <div class="name">Hamna Fatima</div>
+          <div class="role">BS Nutritionist &nbsp;·&nbsp; 1 Year Experience</div>
+        </div>
+      </div>
+
+      <div class="hero-actions">
+        <a href="#contact" class="btn btn-primary">Book a Consultation
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#services" class="btn btn-outline">Explore Services</a>
+      </div>
+    </div>
+
+    <div class="hero-visual reveal in-view">
+      <div class="blob-shape">
+        <div class="placeholder-mark">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5"><path d="M12 3c-3 3-5 6-5 9a5 5 0 0010 0c0-3-2-6-5-9z"/><path d="M12 12v9"/></svg>
+          <span>Hamna Fatima</span>
+          <small>Replace with a professional photo</small>
+        </div>
+      </div>
+      <div class="float-badge fb1">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><path d="M4 13a8 8 0 0116 0"/><path d="M12 21V13"/><path d="M9 21h6"/></svg>
+        <div><div class="fb-title">Balanced Plans</div><div class="fb-sub">Built around you</div></div>
+      </div>
+      <div class="float-badge fb2">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+        <div><div class="fb-title">1:1 Sessions</div><div class="fb-sub">Client-focused</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider" aria-hidden="true">
+  <svg viewBox="0 0 1200 46" preserveAspectRatio="none"><path d="M0 20 Q 150 0 300 20 T 600 20 T 900 20 T 1200 20 V46 H0 Z" fill="#F1E9DA"/></svg>
+</div>
+
+<!-- ================= ABOUT ================= -->
+<section class="about" id="about">
+  <div class="wrap about-grid">
+    <div class="about-photo reveal">
+      <div class="frame">
+        <div class="placeholder-mark">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></svg>
+          <span>Profile Photo</span>
+          <small>Editable placeholder</small>
+        </div>
+      </div>
+    </div>
+    <div class="about-copy reveal">
+      <span class="eyebrow">About Hamna</span>
+      <h2>Meet Hamna Fatima</h2>
+      <p>Hamna Fatima is a BS Nutritionist based in Multan, Pakistan, dedicated to helping individuals build a healthier relationship with food through practical, personalized guidance.</p>
+      <p>Her approach centers on understanding each client's lifestyle, preferences and everyday routine, then translating that into realistic nutrition guidance that fits naturally into daily life rather than working against it.</p>
+      <p>With a foundation in nutrition education and a genuinely client-first approach, Hamna focuses on sustainable habits over quick fixes — helping clients move toward their goals one practical step at a time.</p>
+      <div class="about-tags">
+        <span>BS Nutritionist</span>
+        <span>1 Year Experience</span>
+        <span>Multan, Pakistan</span>
+      </div>
+      <a href="#services" class="btn btn-primary">Start Your Nutrition Journey
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= STATS / EXPERIENCE ================= -->
+<section class="section stats" id="experience">
+  <div class="wrap">
+    <div class="section-head center reveal">
+      <span class="eyebrow">Experience &amp; Focus</span>
+      <h2>Credentials Built On Care, Not Claims</h2>
+      <p>A grounded practice focused on doing a few things well — for every client, every time.</p>
+    </div>
+    <div class="stats-grid reveal-stagger">
+      <div class="stat-card"><div class="num">1+ Year</div><div class="label">Professional Experience</div></div>
+      <div class="stat-card"><div class="num">BS</div><div class="label">Nutrition Education</div></div>
+      <div class="stat-card"><div class="num">Personalized</div><div class="label">Nutrition Guidance</div></div>
+      <div class="stat-card"><div class="num">1:1</div><div class="label">Client-Focused Approach</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SERVICES ================= -->
+<section class="section" id="services">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">What Hamna Offers</span>
+      <h2>Nutrition Services Designed Around You</h2>
+      <p>Every service starts with your goals, your routine and your food preferences — not a generic plan.</p>
+    </div>
+    <div class="services-grid reveal-stagger">
+      <div class="service-card">
+        <div class="icon-wrap"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 9h8M8 13h5"/></svg></div>
+        <h3>Personalized Diet Plans</h3>
+        <p>Customized nutrition guidance designed around individual goals, lifestyle and food preferences.</p>
+      </div>
+      <div class="service-card">
+        <div class="icon-wrap"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><path d="M4 20V10M12 20V4M20 20v-7"/></svg></div>
+        <h3>Weight Management</h3>
+        <p>Practical nutrition strategies focused on sustainable healthy habits and long-term lifestyle improvement.</p>
+      </div>
+      <div class="service-card">
+        <div class="icon-wrap"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg></div>
+        <h3>Healthy Lifestyle Planning</h3>
+        <p>Guidance for building balanced eating habits and making healthier everyday food choices.</p>
+      </div>
+      <div class="service-card">
+        <div class="icon-wrap"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><path d="M8 4v6l-4 8a2 2 0 002 3h12a2 2 0 002-3l-4-8V4"/><path d="M8 4h8"/></svg></div>
+        <h3>Personalized Nutrition Consultation</h3>
+        <p>One-on-one consultation to understand individual nutrition goals and create a practical approach.</p>
+      </div>
+      <div class="service-card">
+        <div class="icon-wrap"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 4v3"/></svg></div>
+        <h3>Meal Planning</h3>
+        <p>Simple and realistic meal planning designed to make healthy eating easier and more consistent.</p>
+      </div>
+      <div class="service-card">
+        <div class="icon-wrap"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><path d="M12 3c-3 3-5 6-5 9a5 5 0 0010 0c0-3-2-6-5-9z"/><path d="M12 12v9"/></svg></div>
+        <h3>General Wellness Nutrition</h3>
+        <p>Everyday nutrition guidance focused on balanced eating, healthy habits and overall wellbeing.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider" aria-hidden="true">
+  <svg viewBox="0 0 1200 46" preserveAspectRatio="none"><path d="M0 26 Q 150 46 300 26 T 600 26 T 900 26 T 1200 26 V46 H0 Z" fill="#F1E9DA"/></svg>
+</div>
+
+<!-- ================= PROGRAMS ================= -->
+<section class="section programs" id="programs">
+  <div class="wrap">
+    <div class="section-head center reveal">
+      <span class="eyebrow">Programs</span>
+      <h2>Choose Your Nutrition Journey</h2>
+      <p>Three practical starting points — every path can be discussed and tailored during your consultation.</p>
+    </div>
+    <div class="programs-grid reveal-stagger">
+      <div class="program-card">
+        <div class="program-top">
+          <span class="tag">Single Session</span>
+          <h3>Nutrition Consultation</h3>
+          <p>A personalized one-on-one session focused on understanding goals and creating a practical nutrition direction.</p>
+        </div>
+        <div class="program-bottom"><a href="#contact" class="btn btn-outline">Book Consultation</a></div>
+      </div>
+      <div class="program-card featured">
+        <div class="program-top">
+          <span class="tag">Most Requested</span>
+          <h3>Personalized Diet Plan</h3>
+          <p>A customized nutrition plan designed around lifestyle, preferences and individual goals.</p>
+        </div>
+        <div class="program-bottom"><a href="#contact" class="btn btn-light">Get Started</a></div>
+      </div>
+      <div class="program-card">
+        <div class="program-top">
+          <span class="tag">Ongoing Support</span>
+          <h3>Lifestyle Transformation</h3>
+          <p>Ongoing nutrition guidance focused on building sustainable healthy habits.</p>
+        </div>
+        <div class="program-bottom"><a href="#contact" class="btn btn-outline">Learn More</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= WHY CHOOSE ================= -->
+<section class="section" id="why">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">The Difference</span>
+      <h2>Why Choose Hamna Fatima?</h2>
+      <p>A practice built around six simple commitments to every client.</p>
+    </div>
+    <div class="why-grid reveal-stagger">
+      <div class="why-item">
+        <svg class="num-sprig sprig sprig-draw" viewBox="0 0 44 44"><path d="M22 6c-8 6-8 20 0 32"/><path d="M22 6c8 6 8 20 0 32"/></svg>
+        <div><h4>Personalized Approach</h4><p>Guidance shaped around your goals, not a one-size-fits-all plan.</p></div>
+      </div>
+      <div class="why-item">
+        <svg class="num-sprig sprig sprig-draw" viewBox="0 0 44 44"><circle cx="22" cy="22" r="15"/><path d="M22 14v8l6 4"/></svg>
+        <div><h4>Practical Nutrition Guidance</h4><p>Recommendations that fit into a real, everyday routine.</p></div>
+      </div>
+      <div class="why-item">
+        <svg class="num-sprig sprig sprig-draw" viewBox="0 0 44 44"><path d="M10 30c6 6 18 6 24 0M10 20c6 6 18 6 24 0"/></svg>
+        <div><h4>Sustainable Healthy Habits</h4><p>Focused on long-term change rather than short-term fixes.</p></div>
+      </div>
+      <div class="why-item">
+        <svg class="num-sprig sprig sprig-draw" viewBox="0 0 44 44"><circle cx="16" cy="18" r="6"/><path d="M8 36c1-7 6-11 8-11s7 4 8 11"/></svg>
+        <div><h4>One-to-One Support</h4><p>Direct, personal attention throughout your journey.</p></div>
+      </div>
+      <div class="why-item">
+        <svg class="num-sprig sprig sprig-draw" viewBox="0 0 44 44"><path d="M8 30 Q22 8 36 30"/><path d="M22 30V16"/></svg>
+        <div><h4>Lifestyle-Focused Planning</h4><p>Nutrition guidance that considers your whole routine, not just meals.</p></div>
+      </div>
+      <div class="why-item">
+        <svg class="num-sprig sprig sprig-draw" viewBox="0 0 44 44"><path d="M22 8c6 0 10 5 10 10s-4 10-10 16c-6-6-10-11-10-16S16 8 22 8z"/></svg>
+        <div><h4>Client-Centered Care</h4><p>Your comfort, questions and pace always come first.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= HOW IT WORKS ================= -->
+<section class="section how">
+  <div class="wrap">
+    <div class="section-head center reveal">
+      <span class="eyebrow">Getting Started</span>
+      <h2>How It Works</h2>
+      <p>A simple, four-step path from first message to healthier habits.</p>
+    </div>
+    <div class="how-track reveal-stagger">
+      <div class="how-step">
+        <div class="step-mark">01</div>
+        <h4>Book Your Consultation</h4>
+        <p>Choose a convenient way to get in touch.</p>
+      </div>
+      <div class="how-step">
+        <div class="step-mark">02</div>
+        <h4>Understand Your Goals</h4>
+        <p>Discuss your lifestyle, food preferences and nutrition goals.</p>
+      </div>
+      <div class="how-step">
+        <div class="step-mark">03</div>
+        <h4>Get Your Personalized Guidance</h4>
+        <p>Receive practical nutrition recommendations tailored to your needs.</p>
+      </div>
+      <div class="how-step">
+        <div class="step-mark">04</div>
+        <h4>Build Better Habits</h4>
+        <p>Work toward creating sustainable and healthier everyday habits.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TESTIMONIALS ================= -->
+<section class="section" id="testimonials">
+  <div class="wrap">
+    <div class="section-head center reveal">
+      <span class="eyebrow">Client Voices</span>
+      <h2>What Clients Say</h2>
+      <p>Real client feedback will appear here — each card below is an editable placeholder.</p>
+    </div>
+    <div class="testi-grid reveal-stagger">
+      <div class="testi-card">
+        <span class="quote-mark">"</span>
+        <p>Add a real client testimonial here.</p>
+        <div class="who"><div class="av"></div><div><div class="n">Client Name</div><div class="r">Editable placeholder</div></div></div>
+      </div>
+      <div class="testi-card">
+        <span class="quote-mark">"</span>
+        <p>Add a real client testimonial here.</p>
+        <div class="who"><div class="av"></div><div><div class="n">Client Name</div><div class="r">Editable placeholder</div></div></div>
+      </div>
+      <div class="testi-card">
+        <span class="quote-mark">"</span>
+        <p>Add a real client testimonial here.</p>
+        <div class="who"><div class="av"></div><div><div class="n">Client Name</div><div class="r">Editable placeholder</div></div></div>
+      </div>
+    </div>
+    <p class="testi-note">These are placeholder cards — replace with real, consented client feedback.</p>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section class="section faq" id="faq">
+  <div class="wrap">
+    <div class="section-head center reveal">
+      <span class="eyebrow">Questions</span>
+      <h2>Frequently Asked Questions</h2>
+      <p>Everything you might want to know before booking your first consultation.</p>
+    </div>
+    <div class="faq-list reveal">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">What does a nutrition consultation include?<span class="plus"></span></button>
+        <div class="faq-a"><p>A consultation typically includes a conversation about your goals, current eating habits, lifestyle and preferences, followed by practical next-step guidance. Details can be customized and edited here.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">Can I get a personalized diet plan?<span class="plus"></span></button>
+        <div class="faq-a"><p>Yes. Diet plans are built around your individual goals, lifestyle and food preferences rather than a generic template. Edit this answer with your specific process.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">Where is Hamna Fatima based?<span class="plus"></span></button>
+        <div class="faq-a"><p>Hamna Fatima is based in Multan, Pakistan. Add details here about in-person or online availability.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">How can I book a consultation?<span class="plus"></span></button>
+        <div class="faq-a"><p>You can book a consultation using the contact form below, or through WhatsApp, phone or email once those details are added.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">Is the nutrition plan customized to my lifestyle?<span class="plus"></span></button>
+        <div class="faq-a"><p>Yes, every plan is created around your daily routine, food preferences and personal goals rather than a one-size-fits-all approach.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">Can I contact Hamna through Instagram or WhatsApp?<span class="plus"></span></button>
+        <div class="faq-a"><p>Yes — Instagram and WhatsApp details are available in the contact section below. Replace the placeholders with your live links.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= INSTAGRAM ================= -->
+<section class="section insta">
+  <div class="wrap insta-inner">
+    <span class="eyebrow">Social</span>
+    <h2>Follow the Nutrition Journey</h2>
+    <p style="margin-top:16px;color:#5A574F;">Follow Hamna Fatima on Instagram for nutrition tips, wellness content and updates.</p>
+    <div class="insta-handle">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+      @hf_hamnaesthetics
+    </div>
+    <div class="insta-grid" aria-hidden="true">
+      <div class="insta-tile"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.5"><path d="M12 3c-3 3-5 6-5 9a5 5 0 0010 0c0-3-2-6-5-9z"/></svg></div>
+      <div class="insta-tile"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.5"><circle cx="12" cy="12" r="8"/></svg></div>
+      <div class="insta-tile"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.5"><rect x="5" y="5" width="14" height="14" rx="3"/></svg></div>
+      <div class="insta-tile"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.5"><path d="M4 18l5-9 4 6 3-4 4 7"/></svg></div>
+    </div>
+    <a href="https://www.instagram.com/hf_hamnaesthetics" target="_blank" rel="noopener" class="btn btn-primary">
+      Follow on Instagram
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+    </a>
+  </div>
+</section>
+
+<!-- ================= CTA BAND ================= -->
+<section style="padding:20px 0 100px;">
+  <div class="cta-band reveal">
+    <span class="eyebrow" style="color:#E4D9BE;">&nbsp;</span>
+    <h2>Ready to Start Your Nutrition Journey?</h2>
+    <p>Take the first step toward healthier habits with personalized nutrition guidance.</p>
+    <a href="https://wa.me/00000000000" target="_blank" rel="noopener" class="btn btn-light">Book a Consultation</a>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section class="section" id="contact">
+  <div class="wrap contact-grid">
+    <div class="contact-info reveal">
+      <span class="eyebrow">Get In Touch</span>
+      <h2 style="margin-top:14px;">Hamna Fatima</h2>
+      <div class="role">BS Nutritionist</div>
+
+      <div class="contact-row">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><path d="M12 21s-7-6.2-7-11a7 7 0 0114 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></div>
+        <div><div class="t">Location</div><div class="v">Multan, Pakistan</div></div>
+      </div>
+      <div class="contact-row">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><path d="M3 5h18v14H3z"/><path d="M3 6l9 7 9-7"/></svg></div>
+        <div><div class="t">Email</div><div class="v">hello@hamnafatima.com <span style="color:#B0AC9F;font-weight:400;">(placeholder)</span></div></div>
+      </div>
+      <div class="contact-row">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><path d="M4 5c0 8 7 15 15 15l3-4-6-2-2 2c-3-1-6-4-7-7l2-2-2-6z"/></svg></div>
+        <div><div class="t">Phone</div><div class="v">+92 3XX XXXXXXX <span style="color:#B0AC9F;font-weight:400;">(placeholder)</span></div></div>
+      </div>
+      <div class="contact-row">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><path d="M3 8l9 6 9-6"/><rect x="3" y="5" width="18" height="14" rx="2"/></svg></div>
+        <div><div class="t">WhatsApp</div><div class="v">wa.me/00000000000 <span style="color:#B0AC9F;font-weight:400;">(placeholder)</span></div></div>
+      </div>
+      <div class="contact-row">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 3v3M16 3v3"/></svg></div>
+        <div><div class="t">Appointment Details</div><div class="v">Available by consultation — add your hours here</div></div>
+      </div>
+    </div>
+
+    <div class="contact-form reveal">
+      <form id="contactForm">
+        <div id="formFields">
+          <div class="form-row">
+            <div class="field"><label for="fname">Full Name</label><input id="fname" type="text" required placeholder="Your full name"></div>
+            <div class="field"><label for="fphone">Phone Number</label><input id="fphone" type="tel" required placeholder="03XX XXXXXXX"></div>
+          </div>
+          <div class="form-row">
+            <div class="field"><label for="femail">Email</label><input id="femail" type="email" required placeholder="you@example.com"></div>
+            <div class="field"><label for="fdate">Preferred Consultation Date</label><input id="fdate" type="date"></div>
+          </div>
+          <div class="form-row">
+            <div class="field full"><label for="fmsg">Message</label><textarea id="fmsg" placeholder="Tell Hamna a little about your goals..."></textarea></div>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">Request Consultation</button>
+          <p class="form-note">This form is a front-end placeholder — connect it to your email or booking service to receive submissions.</p>
+        </div>
+        <div class="form-success" id="formSuccess">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><path d="M20 6L9 17l-5-5"/></svg>
+          <h3 style="font-size:20px;margin-bottom:8px;">Request Received</h3>
+          <p style="color:#635F55;font-size:14.5px;">Thank you — Hamna will get back to you soon to confirm your consultation.</p>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="#home" class="logo"><span class="dot"></span>Hamna Fatima</a>
+        <p>BS Nutritionist offering personalized, practical nutrition guidance in Multan, Pakistan.</p>
+      </div>
+      <ul class="footer-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#programs">Programs</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="footer-social">
+        <a href="https://www.instagram.com/hf_hamnaesthetics" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>Hamna Fatima | BS Nutritionist — Multan, Pakistan</span>
+      <span>© 2026 Hamna Fatima. All Rights Reserved.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+// Sticky nav shadow
+const header = document.getElementById('siteHeader');
+window.addEventListener('scroll', () => {
+  header.classList.toggle('scrolled', window.scrollY > 30);
+});
+
+// Mobile menu
+const burger = document.getElementById('burger');
+const mobileMenu = document.getElementById('mobileMenu');
+burger.addEventListener('click', () => {
+  const open = mobileMenu.classList.toggle('open');
+  burger.classList.toggle('open', open);
+  burger.setAttribute('aria-expanded', open);
+});
+mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+  mobileMenu.classList.remove('open');
+  burger.classList.remove('open');
+}));
+
+// Scroll reveal
+const io = new IntersectionObserver((entries) => {
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in-view'); io.unobserve(e.target); } });
+}, { threshold: 0.15 });
+document.querySelectorAll('.reveal, .reveal-stagger, .sprig-draw').forEach(el => io.observe(el));
+
+// FAQ accordion
+document.querySelectorAll('.faq-item').forEach(item => {
+  const q = item.querySelector('.faq-q');
+  const a = item.querySelector('.faq-a');
+  q.addEventListener('click', () => {
+    const isOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item.open').forEach(other => {
+      if (other !== item) {
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded', 'false');
+        other.querySelector('.faq-a').style.maxHeight = null;
+      }
+    });
+    item.classList.toggle('open', !isOpen);
+    q.setAttribute('aria-expanded', String(!isOpen));
+    a.style.maxHeight = !isOpen ? a.scrollHeight + 'px' : null;
+  });
+});
+
+// Contact form (front-end only)
+const form = document.getElementById('contactForm');
+form.addEventListener('submit', (e) => {
+  e.preventDefault();
+  document.getElementById('formFields').style.display = 'none';
+  document.getElementById('formSuccess').classList.add('show');
+});
+</script>
+</body>
+</html>
